@@ -8,5 +8,5 @@ Mi affascinano il mondo dello sviluppo software e l'intelligenza artificiale, so
 
 ### Progetti
 
-**[❄ NeveNatale](https://github.com/whisperingspecter/NeveNatale)**: neve sul desktop di Windows, che si posa sulle finestre e cade quando le scorri. Con luci a tempo di musica, Babbo Natale e un giradischi che comanda Spotify.
+**[❄ NeveNatale](https://github.com/whisperingspecter/NeveNatale)**: neve sul desktop di Windows, che si posa sulle finestre e cade quando le scorri. Con luci a tempo di musica, Babbo Natale e un giradischi che comanda Spotify.<br>
 *C# · .NET 10 · 85 test automatici*
